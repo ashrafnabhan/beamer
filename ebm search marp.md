@@ -93,7 +93,6 @@ style: |
     -   use OR to combine synonyms
     -   use AND to combine concepts
 
-
 # Errors
 
 -   An analysis of published SRs found that 91% of searches contained at least one search error.
@@ -108,15 +107,15 @@ style: |
 # Omitting field tags
 ## Why ignorants do it
 
-- The assume it is the most sensitive option.
-- Unfamiliarity with field syntax ([tiab], [mh], .ti,ab., /exp, :ti,ab,kw).
+- They assume it is the most sensitive option.
+- Ignorance of field syntax ([tiab], [mh], .ti,ab., /exp, :ti,ab,kw).
 - Copying a strategy from one platform to another and losing the tags in translation.
 - Belief that broader is always safer, without checking what "all fields" actually includes.
 
 # How it misleads
 
-1- Lack of Precision (noise)
-2- Unpredictable Automatic Mapping
+- Lack of Precision (noise)
+- Unpredictable Automatic Mapping
     - Recall losses (lowers sensitivity)
     - Loss of reproducibility
     - Uncontrolled bias
@@ -132,8 +131,8 @@ style: |
 
 -   DB name, stating the platform for each
 -   Full search strategy for each DB, copy-paste exactly as run
--   Limits and restrictions (e.g., language, study design)
--   Boolean and proximity operators
+-   Limits and restrictions (e.g., study design)
+-   Boolean operators
 -   Subject headings
 -   Text word searching
 -   Synonyms, related terms, variant spellings, truncation and wildcards
